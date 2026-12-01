@@ -1,67 +1,55 @@
 # 🤖 Gemini AI Data Analyst
 
-An AI-powered universal CSV data analysis application built with **Python, Pandas, Plotly, Streamlit, and Google Gemini**.
+### AI-Assisted Data Analysis · Streamlit · Pandas · Plotly · Gemini
 
-The application allows users to upload almost any CSV dataset and perform automated data profiling, statistical analysis, interactive visualization, data-quality analysis, and natural-language AI analysis using Google Gemini.
+An interactive CSV analysis platform combining traditional data analysis with natural-language AI assistance.
 
----
-
-## 👨‍💻 Author
-
-**Yash Aware**
-
-**Computer Science and Engineering (Data Science)**
+[![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/) [![Streamlit](https://img.shields.io/badge/Streamlit-App-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://streamlit.io/) [![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-150458?style=for-the-badge&logo=pandas&logoColor=white)](https://pandas.pydata.org/) [![Plotly](https://img.shields.io/badge/Plotly-Visualization-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)](https://plotly.com/)
 
 ---
 
-## 📌 Project Overview
+## ✦ Product Idea
 
-The **Gemini AI Data Analyst** is an interactive data-analysis platform designed to simplify the process of understanding and analyzing CSV datasets.
+**Pandas calculates the facts. Plotly visualizes the data. Gemini explains the insights.**
 
-Traditional data analysis often requires users to manually inspect datasets, calculate statistics, identify missing values, create visualizations, and interpret patterns.
+Users can upload a CSV dataset and explore automated profiling, statistical analysis, interactive visualizations, data-quality checks and natural-language AI analysis.
 
-This project combines:
+## 🚀 Features
 
-- 🐍 Python
-- 🐼 Pandas
-- 📊 Plotly
-- 🎨 Streamlit
-- ✨ Google Gemini AI
+- 📂 CSV upload
+- 🔎 Dataset profiling
+- 📊 Statistical summaries
+- 🧹 Missing-value and duplicate analysis
+- 📈 Interactive Plotly visualizations
+- 🔗 Correlation analysis
+- ✨ Natural-language AI insights
+- 💡 Suggested follow-up analyses
+- 🧠 Local calculations with Pandas
 
-to create a unified platform where users can upload a dataset and interact with it through both traditional data-analysis techniques and natural-language AI.
+## 🔄 Workflow
 
-The application follows a simple principle:
+**Upload → Profile → Analyze → Visualize → Ask AI → Discover Insights**
 
-> **Pandas calculates the facts, Plotly visualizes the data, and Gemini explains the insights.**
+## 🏗️ Architecture
+
+**Streamlit UI → Pandas / NumPy analysis → Plotly visualization → Gemini AI explanation**
+
+## ▶️ Run Locally
+
+Install dependencies with `pip install -r requirements.txt`, then run `streamlit run app.py`.
+
+Configure the required Gemini API credential through an environment variable. Never commit API keys.
+
+## 🧪 Quality
+
+The repository includes a GitHub Actions workflow for lightweight Python validation and syntax checks.
+
+## 👤 Author
+
+**Yash Aware** · AI / ML · Data Analytics · Python
+
+[GitHub](https://github.com/yashaware) · [LinkedIn](https://linkedin.com/in/yash-aware-a5980330b)
 
 ---
 
-# 🎯 Objectives
-
-The main objectives of this project are:
-
-1. Provide an easy-to-use CSV data-analysis platform.
-2. Automatically profile uploaded datasets.
-3. Identify data types and column characteristics.
-4. Detect missing values and duplicate records.
-5. Generate statistical summaries.
-6. Create interactive visualizations.
-7. Calculate correlations between numerical variables.
-8. Provide natural-language dataset explanations.
-9. Generate AI-powered insights using Google Gemini.
-10. Recommend useful future analyses.
-11. Support datasets from different domains.
-12. Maintain numerical accuracy by performing calculations locally with Pandas.
-
----
-
-# 🚀 Main Features
-
-## 📂 1. CSV Dataset Upload
-
-Users can upload a CSV dataset directly through the Streamlit interface.
-
-Supported file type:
-
-```text
-.csv
+*Portfolio project demonstrating the integration of data analytics, interactive visualization and generative AI.*
